@@ -6,24 +6,24 @@ using namespace std;
 int main()
 {
     //тестирование класса комплексных чисел
-    Complex A, B( -4 ), C( 23.0, 45.9 );
-    cout << A << "," << B << "," << C << endl;
+    ComplexA, ComplexB( -4 ), ComplexC( 23.0, 45.9 );
+    cout << ComplexA << "," << ComplexB << "," << ComplexC << endl;
 
-    A = B + C;
-    cout << "A = B + C, A = " << A << endl;
+    ComplexA = ComplexB + ComplexC;
+    cout << "ComplexA = ComplexB + ComplexC, ComplexA = " << ComplexA << endl;
 
-    Complex M = B - C;
-    cout << "M = B - C, M = " << M << endl;
+    ComplexM = ComplexB - ComplexC;
+    cout << "ComplexM = ComplexB - ComplexC, ComplexM = " << ComplexM << endl;
 
-    cout << "M * A = " << M * A << endl;
-    cout << "M / 4.45 = " << M / 4.45 << endl;
+    cout << "ComplexM * ComplexA = " << ComplexM * ComplexA << endl;
+    cout << "ComplexM / 4.45 = " << ComplexM / 4.45 << endl;
 
-    Complex D;
-  	cout << "Enter complex number D = ";
-  	cin >> D;
+    ComplexD;
+  	cout << "Enter complex number ComplexD = ";
+  	cin >> ComplexD;
 
-  	A += C + D;
-  	cout << "D = " << D << "\nA = " << A << endl;
+  	ComplexA += ComplexC + ComplexD;
+  	cout << "ComplexD = " << ComplexD << "\nComplexA = " << ComplexA << endl;
 
   	return 0;
 }
