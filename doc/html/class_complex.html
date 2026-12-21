@@ -1,0 +1,1668 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Complex Numbers: Класс Complex</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Complex Numbers
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_complex.html','','class_complex-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс Complex</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс комплексного числа вида Re + Im*i.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="mycomplex_8h_source.html">mycomplex.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a7bf9edc279e3a3fda953bf2112f3d1bb" id="r_a7bf9edc279e3a3fda953bf2112f3d1bb"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7bf9edc279e3a3fda953bf2112f3d1bb">Complex</a> (double aRe=0, double aIm=0)</td></tr>
+<tr class="memdesc:a7bf9edc279e3a3fda953bf2112f3d1bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор с параметрами (по умолчанию 0 + 0i).  <br /></td></tr>
+<tr class="memitem:a466cd7b664cc6a864937ceb3dead1323" id="r_a466cd7b664cc6a864937ceb3dead1323"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a466cd7b664cc6a864937ceb3dead1323">Complex</a> (const <a class="el" href="class_complex.html">Complex</a> &amp;other)</td></tr>
+<tr class="memdesc:a466cd7b664cc6a864937ceb3dead1323"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор копирования.  <br /></td></tr>
+<tr class="memitem:a70e14b17c92e3da779686b98f9f3bb2d" id="r_a70e14b17c92e3da779686b98f9f3bb2d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a70e14b17c92e3da779686b98f9f3bb2d">~Complex</a> ()</td></tr>
+<tr class="memdesc:a70e14b17c92e3da779686b98f9f3bb2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Деструктор.  <br /></td></tr>
+<tr class="memitem:ae89f691ae1104d55c8beb8075931890a" id="r_ae89f691ae1104d55c8beb8075931890a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae89f691ae1104d55c8beb8075931890a">Set</a> (double aRe, double aIm=0)</td></tr>
+<tr class="memdesc:ae89f691ae1104d55c8beb8075931890a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Установить новые значения действительной и мнимой частей.  <br /></td></tr>
+<tr class="memitem:a59b4c03f7077be915ad20d626c6f7fe8" id="r_a59b4c03f7077be915ad20d626c6f7fe8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a59b4c03f7077be915ad20d626c6f7fe8">operator double</a> ()</td></tr>
+<tr class="memdesc:a59b4c03f7077be915ad20d626c6f7fe8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Преобразование комплексного числа к типу double.  <br /></td></tr>
+<tr class="memitem:a58d7c29c61d424236f183767ed57b716" id="r_a58d7c29c61d424236f183767ed57b716"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a58d7c29c61d424236f183767ed57b716">abs</a> ()</td></tr>
+<tr class="memdesc:a58d7c29c61d424236f183767ed57b716"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычислить модуль комплексного числа.  <br /></td></tr>
+<tr class="memitem:a820afcbb330df716577459d7a3aa3a1c" id="r_a820afcbb330df716577459d7a3aa3a1c"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a>&#160;</td><td class="memItemRight"><a class="el" href="#a820afcbb330df716577459d7a3aa3a1c">operator+</a> (const <a class="el" href="class_complex.html">Complex</a> &amp;other)</td></tr>
+<tr class="memdesc:a820afcbb330df716577459d7a3aa3a1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сложение с комплексным числом.  <br /></td></tr>
+<tr class="memitem:a36739619a07b5478bcd8a28ad2f8b7da" id="r_a36739619a07b5478bcd8a28ad2f8b7da"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a>&#160;</td><td class="memItemRight"><a class="el" href="#a36739619a07b5478bcd8a28ad2f8b7da">operator-</a> (const <a class="el" href="class_complex.html">Complex</a> &amp;other)</td></tr>
+<tr class="memdesc:a36739619a07b5478bcd8a28ad2f8b7da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычитание комплексного числа.  <br /></td></tr>
+<tr class="memitem:aa9b4a7d6083ca7040ddd4fe93db5c19d" id="r_aa9b4a7d6083ca7040ddd4fe93db5c19d"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa9b4a7d6083ca7040ddd4fe93db5c19d">operator*</a> (const <a class="el" href="class_complex.html">Complex</a> &amp;other)</td></tr>
+<tr class="memdesc:aa9b4a7d6083ca7040ddd4fe93db5c19d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Умножение на комплексное число.  <br /></td></tr>
+<tr class="memitem:a9db5c4617a5d1cb9c552d7a97492b6a9" id="r_a9db5c4617a5d1cb9c552d7a97492b6a9"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9db5c4617a5d1cb9c552d7a97492b6a9">operator/</a> (const double &amp;other)</td></tr>
+<tr class="memdesc:a9db5c4617a5d1cb9c552d7a97492b6a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Деление на комплексное число.  <br /></td></tr>
+<tr class="memitem:a030fca0082197ce76131444f75766c69" id="r_a030fca0082197ce76131444f75766c69"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a>&#160;</td><td class="memItemRight"><a class="el" href="#a030fca0082197ce76131444f75766c69">operator+</a> (const double &amp;other)</td></tr>
+<tr class="memdesc:a030fca0082197ce76131444f75766c69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сложение с вещественным числом.  <br /></td></tr>
+<tr class="memitem:ab841d2a1a88acb65ba813f664ecafbc8" id="r_ab841d2a1a88acb65ba813f664ecafbc8"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab841d2a1a88acb65ba813f664ecafbc8">operator-</a> (const double &amp;other)</td></tr>
+<tr class="memdesc:ab841d2a1a88acb65ba813f664ecafbc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычитание вещественного числа.  <br /></td></tr>
+<tr class="memitem:a8e2bd29e07635bbf7d46a784a18dcdf9" id="r_a8e2bd29e07635bbf7d46a784a18dcdf9"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8e2bd29e07635bbf7d46a784a18dcdf9">operator*</a> (const double &amp;other)</td></tr>
+<tr class="memdesc:a8e2bd29e07635bbf7d46a784a18dcdf9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Умножение на вещественное число.  <br /></td></tr>
+<tr class="memitem:aae6fdd5b1c287b517e2a19df7df0ad15" id="r_aae6fdd5b1c287b517e2a19df7df0ad15"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#aae6fdd5b1c287b517e2a19df7df0ad15">operator+=</a> (const <a class="el" href="class_complex.html">Complex</a> &amp;other)</td></tr>
+<tr class="memdesc:aae6fdd5b1c287b517e2a19df7df0ad15"><td class="mdescLeft">&#160;</td><td class="mdescRight">Прибавление комплексного числа к текущему.  <br /></td></tr>
+<tr class="memitem:ad564b39e1ee7a3f5135dd20a7bbd6eaa" id="r_ad564b39e1ee7a3f5135dd20a7bbd6eaa"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#ad564b39e1ee7a3f5135dd20a7bbd6eaa">operator-=</a> (const <a class="el" href="class_complex.html">Complex</a> &amp;other)</td></tr>
+<tr class="memdesc:ad564b39e1ee7a3f5135dd20a7bbd6eaa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычитание комплексного числа из текущего.  <br /></td></tr>
+<tr class="memitem:a88c2efcd86488de884da018a36b926c2" id="r_a88c2efcd86488de884da018a36b926c2"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a88c2efcd86488de884da018a36b926c2">operator*=</a> (const <a class="el" href="class_complex.html">Complex</a> &amp;other)</td></tr>
+<tr class="memdesc:a88c2efcd86488de884da018a36b926c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Умножение текущего числа на комплексное.  <br /></td></tr>
+<tr class="memitem:a7ab96e130b03669ac03ae91d80d88271" id="r_a7ab96e130b03669ac03ae91d80d88271"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a7ab96e130b03669ac03ae91d80d88271">operator+=</a> (const double &amp;other)</td></tr>
+<tr class="memdesc:a7ab96e130b03669ac03ae91d80d88271"><td class="mdescLeft">&#160;</td><td class="mdescRight">Прибавление вещественного числа к текущему.  <br /></td></tr>
+<tr class="memitem:a2d3bbbb5f95269c030a3a658dc3ba0d4" id="r_a2d3bbbb5f95269c030a3a658dc3ba0d4"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a2d3bbbb5f95269c030a3a658dc3ba0d4">operator-=</a> (const double &amp;other)</td></tr>
+<tr class="memdesc:a2d3bbbb5f95269c030a3a658dc3ba0d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычитание вещественного числа из текущего.  <br /></td></tr>
+<tr class="memitem:a004f6dcb2230c13ff88e857c281254af" id="r_a004f6dcb2230c13ff88e857c281254af"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a004f6dcb2230c13ff88e857c281254af">operator*=</a> (const double &amp;other)</td></tr>
+<tr class="memdesc:a004f6dcb2230c13ff88e857c281254af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Умножение текущего числа на вещественное.  <br /></td></tr>
+<tr class="memitem:a0a307b8de55cd8f98625c65af7976b81" id="r_a0a307b8de55cd8f98625c65af7976b81"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a0a307b8de55cd8f98625c65af7976b81">operator/=</a> (const double &amp;other)</td></tr>
+<tr class="memdesc:a0a307b8de55cd8f98625c65af7976b81"><td class="mdescLeft">&#160;</td><td class="mdescRight">Деление текущего числа на вещественное.  <br /></td></tr>
+<tr class="memitem:a3c57cf8e8be7a9314a20cb3d770f71cf" id="r_a3c57cf8e8be7a9314a20cb3d770f71cf"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a3c57cf8e8be7a9314a20cb3d770f71cf">operator=</a> (const <a class="el" href="class_complex.html">Complex</a> &amp;other)</td></tr>
+<tr class="memdesc:a3c57cf8e8be7a9314a20cb3d770f71cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Присваивание комплексного числа.  <br /></td></tr>
+<tr class="memitem:a9e4a61b6e0f9b1cd652be7f480f32899" id="r_a9e4a61b6e0f9b1cd652be7f480f32899"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a9e4a61b6e0f9b1cd652be7f480f32899">operator=</a> (const double &amp;other)</td></tr>
+<tr class="memdesc:a9e4a61b6e0f9b1cd652be7f480f32899"><td class="mdescLeft">&#160;</td><td class="mdescRight">Присваивание вещественного числа.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:aed0f7f2a72da406620581d863a6dc333" id="r_aed0f7f2a72da406620581d863a6dc333"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aed0f7f2a72da406620581d863a6dc333">Re</a></td></tr>
+<tr class="memdesc:aed0f7f2a72da406620581d863a6dc333"><td class="mdescLeft">&#160;</td><td class="mdescRight">Действительная часть числа  <br /></td></tr>
+<tr class="memitem:a25938efdb07e8d21e4a07392a3494e0b" id="r_a25938efdb07e8d21e4a07392a3494e0b"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a></td></tr>
+<tr class="memdesc:a25938efdb07e8d21e4a07392a3494e0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Мнимая часть числа  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+Друзья</h2></td></tr>
+<tr class="memitem:acc3282f5d4985397f0d3da71f28334cf" id="r_acc3282f5d4985397f0d3da71f28334cf"><td class="memItemLeft">istream &amp;&#160;</td><td class="memItemRight"><a class="el" href="#acc3282f5d4985397f0d3da71f28334cf">operator&gt;&gt;</a> (istream &amp;in, <a class="el" href="class_complex.html">Complex</a> &amp;c)</td></tr>
+<tr class="memdesc:acc3282f5d4985397f0d3da71f28334cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Оператор ввода комплексного числа из потока.  <br /></td></tr>
+<tr class="memitem:a05c7798a2023e2c234dd74b73691f605" id="r_a05c7798a2023e2c234dd74b73691f605"><td class="memItemLeft">ostream &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a05c7798a2023e2c234dd74b73691f605">operator&lt;&lt;</a> (ostream &amp;out, <a class="el" href="class_complex.html">Complex</a> &amp;c)</td></tr>
+<tr class="memdesc:a05c7798a2023e2c234dd74b73691f605"><td class="mdescLeft">&#160;</td><td class="mdescRight">Оператор вывода комплексного числа в поток.  <br /></td></tr>
+<tr class="memitem:a54a8c50bf8704a61253c27efe111f07a" id="r_a54a8c50bf8704a61253c27efe111f07a"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a>&#160;</td><td class="memItemRight"><a class="el" href="#a54a8c50bf8704a61253c27efe111f07a">operator+</a> (const double &amp;left, const <a class="el" href="class_complex.html">Complex</a> &amp;right)</td></tr>
+<tr class="memdesc:a54a8c50bf8704a61253c27efe111f07a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Сложение: вещественное число + комплексное.  <br /></td></tr>
+<tr class="memitem:ae431aec94b72b7ed60b0f2560280e4a7" id="r_ae431aec94b72b7ed60b0f2560280e4a7"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae431aec94b72b7ed60b0f2560280e4a7">operator-</a> (const double &amp;left, const <a class="el" href="class_complex.html">Complex</a> &amp;right)</td></tr>
+<tr class="memdesc:ae431aec94b72b7ed60b0f2560280e4a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычитание: вещественное число − комплексное.  <br /></td></tr>
+<tr class="memitem:aa2a98323fa25196f6638e8610dda5938" id="r_aa2a98323fa25196f6638e8610dda5938"><td class="memItemLeft"><a class="el" href="class_complex.html">Complex</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa2a98323fa25196f6638e8610dda5938">operator*</a> (const double &amp;left, const <a class="el" href="class_complex.html">Complex</a> &amp;right)</td></tr>
+<tr class="memdesc:aa2a98323fa25196f6638e8610dda5938"><td class="mdescLeft">&#160;</td><td class="mdescRight">Умножение: вещественное число * комплексное.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс комплексного числа вида Re + Im*i. </p>
+<p>Хранит действительную (Re) и мнимую (Im) части числа и поддерживает арифметические операции, сравнение, ввод/вывод через потоки. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8h_source.html">mycomplex.h</a> строка <a class="el" href="mycomplex_8h_source.html#l00028">28</a></p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a7bf9edc279e3a3fda953bf2112f3d1bb" name="a7bf9edc279e3a3fda953bf2112f3d1bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7bf9edc279e3a3fda953bf2112f3d1bb">&#9670;&#160;</a></span>Complex() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Complex::Complex </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>aRe</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>aIm</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор с параметрами (по умолчанию 0 + 0i). </p>
+<p>Конструктор с параметрами.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRe</td><td>Действительная часть </td></tr>
+    <tr><td class="paramname">aIm</td><td>Мнимая часть </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00026">26</a></p>
+<div class="fragment"><div class="line"><span class="lineno">   27</span>{</div>
+<div class="line"><span class="lineno">   28</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = aRe;</div>
+<div class="line"><span class="lineno">   29</span>    <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = aIm;</div>
+<div class="line"><span class="lineno">   30</span>}</div>
+<div class="ttc" id="aclass_complex_html_a25938efdb07e8d21e4a07392a3494e0b"><div class="ttname"><a href="#a25938efdb07e8d21e4a07392a3494e0b">Complex::Im</a></div><div class="ttdeci">double Im</div><div class="ttdoc">Мнимая часть числа</div><div class="ttdef"><b>Определения</b> <a href="mycomplex_8h_source.html#l00031">mycomplex.h:31</a></div></div>
+<div class="ttc" id="aclass_complex_html_aed0f7f2a72da406620581d863a6dc333"><div class="ttname"><a href="#aed0f7f2a72da406620581d863a6dc333">Complex::Re</a></div><div class="ttdeci">double Re</div><div class="ttdoc">Действительная часть числа</div><div class="ttdef"><b>Определения</b> <a href="mycomplex_8h_source.html#l00030">mycomplex.h:30</a></div></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызова функции:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a7bf9edc279e3a3fda953bf2112f3d1bb_icgraph.png" border="0" usemap="#aclass_complex_a7bf9edc279e3a3fda953bf2112f3d1bb_icgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a7bf9edc279e3a3fda953bf2112f3d1bb_icgraph" id="aclass_complex_a7bf9edc279e3a3fda953bf2112f3d1bb_icgraph">
+<area shape="rect" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="382,537,515,564"/>
+<area shape="rect" href="class_complex.html#a466cd7b664cc6a864937ceb3dead1323" title="Конструктор копирования." alt="" coords="195,5,328,32"/>
+<area shape="poly" title=" " alt="" coords="442,522,430,418,407,275,392,203,374,137,354,83,332,46,320,35,319,30,336,42,359,80,380,135,397,201,412,274,435,417,447,523"/>
+<area shape="rect" href="class_complex.html#aa9b4a7d6083ca7040ddd4fe93db5c19d" title="Умножение на комплексное число." alt="" coords="195,56,328,83"/>
+<area shape="poly" title=" " alt="" coords="446,521,443,442,429,331,415,271,395,211,367,154,332,103,311,86,309,81,336,99,372,152,400,209,420,270,434,330,448,441,451,523"/>
+<area shape="rect" href="class_complex.html#aa2a98323fa25196f6638e8610dda5938" title="Умножение: вещественное число * комплексное." alt="" coords="7,81,140,108"/>
+<area shape="poly" title=" " alt="" coords="441,521,426,435,403,322,371,215,352,174,332,147,301,131,252,118,142,102,139,97,253,113,303,126,336,143,357,172,376,213,408,321,431,434,446,522"/>
+<area shape="rect" href="class_complex.html#a8e2bd29e07635bbf7d46a784a18dcdf9" title="Умножение на вещественное число." alt="" coords="195,157,328,184"/>
+<area shape="poly" title=" " alt="" coords="444,521,437,457,420,370,406,324,387,278,362,236,332,198,319,187,318,182,336,194,367,233,392,276,411,322,425,369,443,456,449,523"/>
+<area shape="rect" href="class_complex.html#a88c2efcd86488de884da018a36b926c2" title="Умножение текущего числа на комплексное." alt="" coords="191,208,332,235"/>
+<area shape="poly" title=" " alt="" coords="442,521,433,465,414,392,399,353,381,315,359,280,332,249,319,238,317,233,336,245,363,277,386,313,404,351,419,390,438,464,447,522"/>
+<area shape="rect" href="class_complex.html#a004f6dcb2230c13ff88e857c281254af" title="Умножение текущего числа на вещественное." alt="" coords="191,259,332,285"/>
+<area shape="poly" title=" " alt="" coords="440,522,428,474,407,415,376,353,356,324,332,299,318,288,316,283,336,295,360,321,380,350,412,413,433,473,445,522"/>
+<area shape="rect" href="class_complex.html#a820afcbb330df716577459d7a3aa3a1c" title="Сложение с комплексным числом." alt="" coords="194,309,330,336"/>
+<area shape="poly" title=" " alt="" coords="435,523,420,487,397,442,368,397,332,357,306,339,305,334,336,353,372,394,402,440,425,485,440,523"/>
+<area shape="rect" href="class_complex.html#a54a8c50bf8704a61253c27efe111f07a" title="Сложение: вещественное число + комплексное." alt="" coords="5,335,142,361"/>
+<area shape="poly" title=" " alt="" coords="432,524,394,461,366,428,333,401,286,378,236,363,187,355,143,350,140,346,188,349,238,358,288,373,335,396,370,424,398,458,438,523"/>
+<area shape="rect" href="class_complex.html#a030fca0082197ce76131444f75766c69" title="Сложение с вещественным числом." alt="" coords="194,411,330,437"/>
+<area shape="poly" title=" " alt="" coords="422,526,383,489,333,452,311,440,309,435,335,447,386,485,428,525"/>
+<area shape="rect" href="class_complex.html#aae6fdd5b1c287b517e2a19df7df0ad15" title="Прибавление комплексного числа к текущему." alt="" coords="190,461,334,488"/>
+<area shape="poly" title=" " alt="" coords="402,531,333,502,305,491,303,486,335,498,407,529"/>
+<area shape="rect" href="class_complex.html#a7ab96e130b03669ac03ae91d80d88271" title="Прибавление вещественного числа к текущему." alt="" coords="190,512,334,539"/>
+<area shape="poly" title=" " alt="" coords="364,541,335,538,333,533,369,538"/>
+<area shape="rect" href="class_complex.html#a36739619a07b5478bcd8a28ad2f8b7da" title="Вычитание комплексного числа." alt="" coords="196,563,328,589"/>
+<area shape="poly" title=" " alt="" coords="364,563,329,569,327,565,369,560"/>
+<area shape="rect" href="class_complex.html#ae431aec94b72b7ed60b0f2560280e4a7" title="Вычитание: вещественное число − комплексное." alt="" coords="7,588,140,615"/>
+<area shape="poly" title=" " alt="" coords="409,573,375,591,335,604,284,612,233,615,141,611,139,606,232,609,283,606,333,599,373,586,413,570"/>
+<area shape="rect" href="class_complex.html#ab841d2a1a88acb65ba813f664ecafbc8" title="Вычитание вещественного числа." alt="" coords="196,664,328,691"/>
+<area shape="poly" title=" " alt="" coords="421,577,384,612,335,648,301,665,297,661,333,643,381,608,424,573"/>
+<area shape="rect" href="class_complex.html#ad564b39e1ee7a3f5135dd20a7bbd6eaa" title="Вычитание комплексного числа из текущего." alt="" coords="192,715,332,741"/>
+<area shape="poly" title=" " alt="" coords="435,576,396,642,368,676,336,705,316,716,312,712,332,701,364,672,392,639,432,580"/>
+<area shape="rect" href="class_complex.html#a2d3bbbb5f95269c030a3a658dc3ba0d4" title="Вычитание вещественного числа из текущего." alt="" coords="192,765,332,792"/>
+<area shape="poly" title=" " alt="" coords="440,576,427,619,404,666,374,714,336,755,318,767,314,763,332,751,370,710,400,663,422,617,437,581"/>
+<area shape="rect" href="class_complex.html#a9db5c4617a5d1cb9c552d7a97492b6a9" title="Деление на комплексное число." alt="" coords="196,816,328,843"/>
+<area shape="poly" title=" " alt="" coords="443,577,433,628,412,689,380,751,360,780,336,806,319,818,315,813,332,802,356,777,376,748,407,687,428,627,441,582"/>
+<area shape="rect" href="class_complex.html#a0a307b8de55cd8f98625c65af7976b81" title="Деление текущего числа на вещественное." alt="" coords="192,867,332,893"/>
+<area shape="poly" title=" " alt="" coords="446,577,438,637,419,711,404,750,386,789,363,825,336,857,320,868,316,864,332,853,359,821,381,786,399,748,414,710,433,636,443,582"/>
+<area shape="rect" href="class_complex.html#a05c7798a2023e2c234dd74b73691f605" title="Оператор вывода комплексного числа в поток." alt="" coords="190,941,334,968"/>
+<area shape="poly" title=" " alt="" coords="446,577,437,644,418,728,385,821,363,865,336,907,316,928,293,943,290,939,312,923,332,904,358,863,380,819,412,727,432,642,443,582"/>
+<area shape="rect" href="class_complex.html#a3c57cf8e8be7a9314a20cb3d770f71cf" title="Присваивание комплексного числа." alt="" coords="194,992,330,1019"/>
+<area shape="poly" title=" " alt="" coords="449,577,449,658,435,765,420,823,400,880,372,934,336,982,320,994,318,989,332,978,368,931,395,878,415,821,429,764,443,657,447,582"/>
+<area shape="rect" href="class_complex.html#a9e4a61b6e0f9b1cd652be7f480f32899" title="Присваивание вещественного числа." alt="" coords="194,1043,330,1069"/>
+<area shape="poly" title=" " alt="" coords="445,577,434,680,411,815,395,883,378,945,358,997,336,1032,321,1044,318,1040,332,1029,353,994,373,944,390,882,405,814,428,679,443,582"/>
+<area shape="rect" href="class_complex.html#acc3282f5d4985397f0d3da71f28334cf" title="Оператор ввода комплексного числа из потока." alt="" coords="190,1117,334,1144"/>
+<area shape="poly" title=" " alt="" coords="449,577,449,670,435,800,421,873,401,946,373,1017,336,1083,317,1104,294,1119,292,1114,313,1100,332,1080,368,1015,396,944,416,872,430,800,444,670,447,582"/>
+<area shape="poly" title=" " alt="" coords="178,82,142,88,139,84,181,78"/>
+<area shape="poly" title=" " alt="" coords="177,336,144,341,140,337,181,332"/>
+<area shape="poly" title=" " alt="" coords="178,589,142,594,139,590,182,585"/>
+<area shape="poly" title=" " alt="" coords="292,926,283,922,262,920,242,922,232,927,230,932,235,941,229,941,224,933,228,923,241,917,262,915,284,917,298,926"/>
+<area shape="poly" title=" " alt="" coords="292,1102,283,1098,262,1096,242,1098,232,1103,230,1108,235,1118,230,1116,224,1109,228,1099,241,1093,262,1091,284,1093,297,1102"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a466cd7b664cc6a864937ceb3dead1323" name="a466cd7b664cc6a864937ceb3dead1323"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a466cd7b664cc6a864937ceb3dead1323">&#9670;&#160;</a></span>Complex() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Complex::Complex </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор копирования. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Копируемое комплексное число</td></tr>
+    <tr><td class="paramname">aRval</td><td>Копируемое комплексное число </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00036">36</a></p>
+<div class="fragment"><div class="line"><span class="lineno">   37</span>{</div>
+<div class="line"><span class="lineno">   38</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = aRval.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a>;</div>
+<div class="line"><span class="lineno">   39</span>    <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = aRval.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a>;</div>
+<div class="line"><span class="lineno">   40</span>}</div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a466cd7b664cc6a864937ceb3dead1323_cgraph.png" border="0" usemap="#aclass_complex_a466cd7b664cc6a864937ceb3dead1323_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a466cd7b664cc6a864937ceb3dead1323_cgraph" id="aclass_complex_a466cd7b664cc6a864937ceb3dead1323_cgraph">
+<area shape="rect" title="Конструктор копирования." alt="" coords="5,5,139,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="187,5,320,32"/>
+<area shape="poly" title=" " alt="" coords="139,16,174,18,169,19,139,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a70e14b17c92e3da779686b98f9f3bb2d" name="a70e14b17c92e3da779686b98f9f3bb2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70e14b17c92e3da779686b98f9f3bb2d">&#9670;&#160;</a></span>~Complex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Complex::~Complex </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Деструктор. </p>
+<p>Обнуляет действительную и мнимую части числа. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00046">46</a></p>
+<div class="fragment"><div class="line"><span class="lineno">   47</span>{</div>
+<div class="line"><span class="lineno">   48</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = 0.0;</div>
+<div class="line"><span class="lineno">   49</span>    <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = 0.0;</div>
+<div class="line"><span class="lineno">   50</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a58d7c29c61d424236f183767ed57b716" name="a58d7c29c61d424236f183767ed57b716"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58d7c29c61d424236f183767ed57b716">&#9670;&#160;</a></span>abs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Complex::abs </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вычислить модуль комплексного числа. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Модуль числа: sqrt(Re^2 + Im^2) </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00076">76</a></p>
+<div class="fragment"><div class="line"><span class="lineno">   77</span>{</div>
+<div class="line"><span class="lineno">   78</span>    <span class="keywordflow">return</span> sqrt( <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> * <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> + <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> * <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> );</div>
+<div class="line"><span class="lineno">   79</span>}</div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызова функции:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a58d7c29c61d424236f183767ed57b716_icgraph.png" border="0" usemap="#aclass_complex_a58d7c29c61d424236f183767ed57b716_icgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a58d7c29c61d424236f183767ed57b716_icgraph" id="aclass_complex_a58d7c29c61d424236f183767ed57b716_icgraph">
+<area shape="rect" title="Вычислить модуль комплексного числа." alt="" coords="224,5,326,32"/>
+<area shape="rect" href="class_complex.html#a59b4c03f7077be915ad20d626c6f7fe8" title="Преобразование комплексного числа к типу double." alt="" coords="5,5,176,32"/>
+<area shape="poly" title=" " alt="" coords="205,19,176,21,176,16,211,19"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a59b4c03f7077be915ad20d626c6f7fe8" name="a59b4c03f7077be915ad20d626c6f7fe8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59b4c03f7077be915ad20d626c6f7fe8">&#9670;&#160;</a></span>operator double()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Complex::operator double </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Преобразование комплексного числа к типу double. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Действительная часть числа</dd>
+<dd>
+Модуль комплексного числа </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00067">67</a></p>
+<div class="fragment"><div class="line"><span class="lineno">   68</span>{</div>
+<div class="line"><span class="lineno">   69</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="#a58d7c29c61d424236f183767ed57b716">abs</a>();</div>
+<div class="line"><span class="lineno">   70</span>}</div>
+<div class="ttc" id="aclass_complex_html_a58d7c29c61d424236f183767ed57b716"><div class="ttname"><a href="#a58d7c29c61d424236f183767ed57b716">Complex::abs</a></div><div class="ttdeci">double abs()</div><div class="ttdoc">Вычислить модуль комплексного числа.</div><div class="ttdef"><b>Определения</b> <a href="mycomplex_8cpp_source.html#l00076">mycomplex.cpp:76</a></div></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a59b4c03f7077be915ad20d626c6f7fe8_cgraph.png" border="0" usemap="#aclass_complex_a59b4c03f7077be915ad20d626c6f7fe8_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a59b4c03f7077be915ad20d626c6f7fe8_cgraph" id="aclass_complex_a59b4c03f7077be915ad20d626c6f7fe8_cgraph">
+<area shape="rect" title="Преобразование комплексного числа к типу double." alt="" coords="5,5,176,32"/>
+<area shape="rect" href="class_complex.html#a58d7c29c61d424236f183767ed57b716" title="Вычислить модуль комплексного числа." alt="" coords="224,5,326,32"/>
+<area shape="poly" title=" " alt="" coords="176,16,211,19,205,19,176,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aa9b4a7d6083ca7040ddd4fe93db5c19d" name="aa9b4a7d6083ca7040ddd4fe93db5c19d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9b4a7d6083ca7040ddd4fe93db5c19d">&#9670;&#160;</a></span>operator*() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> Complex::operator* </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Умножение на комплексное число. </p>
+<p>Умножение двух комплексных чисел.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Второй множитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Произведение</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Второй множитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Произведение </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00137">137</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  138</span>{</div>
+<div class="line"><span class="lineno">  139</span>    <a class="code hl_function" href="#a7bf9edc279e3a3fda953bf2112f3d1bb">Complex</a> result;</div>
+<div class="line"><span class="lineno">  140</span>    result.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> * aRval.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> - <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> * aRval.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a>;</div>
+<div class="line"><span class="lineno">  141</span>    result.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> * aRval.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> + <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> * aRval.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a>;</div>
+<div class="line"><span class="lineno">  142</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  143</span>}<span class="comment">// operator*</span></div>
+<div class="ttc" id="aclass_complex_html_a7bf9edc279e3a3fda953bf2112f3d1bb"><div class="ttname"><a href="#a7bf9edc279e3a3fda953bf2112f3d1bb">Complex::Complex</a></div><div class="ttdeci">Complex(double aRe=0, double aIm=0)</div><div class="ttdoc">Конструктор с параметрами (по умолчанию 0 + 0i).</div><div class="ttdef"><b>Определения</b> <a href="mycomplex_8cpp_source.html#l00026">mycomplex.cpp:26</a></div></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_aa9b4a7d6083ca7040ddd4fe93db5c19d_cgraph.png" border="0" usemap="#aclass_complex_aa9b4a7d6083ca7040ddd4fe93db5c19d_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_aa9b4a7d6083ca7040ddd4fe93db5c19d_cgraph" id="aclass_complex_aa9b4a7d6083ca7040ddd4fe93db5c19d_cgraph">
+<area shape="rect" title="Умножение на комплексное число." alt="" coords="5,5,139,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="187,5,320,32"/>
+<area shape="poly" title=" " alt="" coords="139,16,174,18,169,19,139,21"/>
+</map>
+</div>
+<div class="dynheader">
+Граф вызова функции:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_aa9b4a7d6083ca7040ddd4fe93db5c19d_icgraph.png" border="0" usemap="#aclass_complex_aa9b4a7d6083ca7040ddd4fe93db5c19d_icgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_aa9b4a7d6083ca7040ddd4fe93db5c19d_icgraph" id="aclass_complex_aa9b4a7d6083ca7040ddd4fe93db5c19d_icgraph">
+<area shape="rect" title="Умножение на комплексное число." alt="" coords="187,5,320,32"/>
+<area shape="rect" href="class_complex.html#aa2a98323fa25196f6638e8610dda5938" title="Умножение: вещественное число * комплексное." alt="" coords="5,5,139,32"/>
+<area shape="poly" title=" " alt="" coords="169,19,139,21,139,16,174,18"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a8e2bd29e07635bbf7d46a784a18dcdf9" name="a8e2bd29e07635bbf7d46a784a18dcdf9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e2bd29e07635bbf7d46a784a18dcdf9">&#9670;&#160;</a></span>operator*() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> Complex::operator* </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Умножение на вещественное число. </p>
+<p>Умножение комплексного числа на вещественное.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Вещественный множитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Произведение</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Вещественный множитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Произведение </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00150">150</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  151</span>{</div>
+<div class="line"><span class="lineno">  152</span>    <a class="code hl_function" href="#a7bf9edc279e3a3fda953bf2112f3d1bb">Complex</a> result;</div>
+<div class="line"><span class="lineno">  153</span>    result.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> * aRval;</div>
+<div class="line"><span class="lineno">  154</span>    result.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> * aRval;</div>
+<div class="line"><span class="lineno">  155</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  156</span>}<span class="comment">// operator*</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a8e2bd29e07635bbf7d46a784a18dcdf9_cgraph.png" border="0" usemap="#aclass_complex_a8e2bd29e07635bbf7d46a784a18dcdf9_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a8e2bd29e07635bbf7d46a784a18dcdf9_cgraph" id="aclass_complex_a8e2bd29e07635bbf7d46a784a18dcdf9_cgraph">
+<area shape="rect" title="Умножение на вещественное число." alt="" coords="5,5,139,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="187,5,320,32"/>
+<area shape="poly" title=" " alt="" coords="139,16,174,18,169,19,139,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a88c2efcd86488de884da018a36b926c2" name="a88c2efcd86488de884da018a36b926c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88c2efcd86488de884da018a36b926c2">&#9670;&#160;</a></span>operator*=() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> &amp; Complex::operator*= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Умножение текущего числа на комплексное. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Множитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Множитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект</dd></dl>
+<p>Использует временную переменную tmpRe для сохранения старого значения Re. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00202">202</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  203</span>{</div>
+<div class="line"><span class="lineno">  204</span>    <span class="keywordtype">double</span> tmpRe = <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a>;</div>
+<div class="line"><span class="lineno">  205</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> * aRval.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> - <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> * aRval.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a>;</div>
+<div class="line"><span class="lineno">  206</span>    <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> * aRval.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> + tmpRe * aRval.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a>;</div>
+<div class="line"><span class="lineno">  207</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">  208</span>}<span class="comment">// operator*=</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a88c2efcd86488de884da018a36b926c2_cgraph.png" border="0" usemap="#aclass_complex_a88c2efcd86488de884da018a36b926c2_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a88c2efcd86488de884da018a36b926c2_cgraph" id="aclass_complex_a88c2efcd86488de884da018a36b926c2_cgraph">
+<area shape="rect" title="Умножение текущего числа на комплексное." alt="" coords="5,5,147,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="195,5,328,32"/>
+<area shape="poly" title=" " alt="" coords="147,16,182,19,177,19,147,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a004f6dcb2230c13ff88e857c281254af" name="a004f6dcb2230c13ff88e857c281254af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a004f6dcb2230c13ff88e857c281254af">&#9670;&#160;</a></span>operator*=() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> &amp; Complex::operator*= </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Умножение текущего числа на вещественное. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Множитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Множитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00237">237</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  238</span>{</div>
+<div class="line"><span class="lineno">  239</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> *= aRval;</div>
+<div class="line"><span class="lineno">  240</span>    <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> *= aRval;</div>
+<div class="line"><span class="lineno">  241</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">  242</span>}<span class="comment">// operator*=</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a004f6dcb2230c13ff88e857c281254af_cgraph.png" border="0" usemap="#aclass_complex_a004f6dcb2230c13ff88e857c281254af_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a004f6dcb2230c13ff88e857c281254af_cgraph" id="aclass_complex_a004f6dcb2230c13ff88e857c281254af_cgraph">
+<area shape="rect" title="Умножение текущего числа на вещественное." alt="" coords="5,5,147,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="195,5,328,32"/>
+<area shape="poly" title=" " alt="" coords="147,16,182,19,177,19,147,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a820afcbb330df716577459d7a3aa3a1c" name="a820afcbb330df716577459d7a3aa3a1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a820afcbb330df716577459d7a3aa3a1c">&#9670;&#160;</a></span>operator+() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> Complex::operator+ </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Сложение с комплексным числом. </p>
+<p>Сложение двух комплексных чисел.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Второе слагаемое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Сумма текущего числа и other</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Второе слагаемое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Сумма текущего числа и aRval </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00086">86</a></p>
+<div class="fragment"><div class="line"><span class="lineno">   87</span>{</div>
+<div class="line"><span class="lineno">   88</span>    <a class="code hl_function" href="#a7bf9edc279e3a3fda953bf2112f3d1bb">Complex</a> result;</div>
+<div class="line"><span class="lineno">   89</span>    result.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> + aRval.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a>;</div>
+<div class="line"><span class="lineno">   90</span>    result.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> + aRval.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a>;</div>
+<div class="line"><span class="lineno">   91</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">   92</span>}<span class="comment">// operator+</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a820afcbb330df716577459d7a3aa3a1c_cgraph.png" border="0" usemap="#aclass_complex_a820afcbb330df716577459d7a3aa3a1c_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a820afcbb330df716577459d7a3aa3a1c_cgraph" id="aclass_complex_a820afcbb330df716577459d7a3aa3a1c_cgraph">
+<area shape="rect" title="Сложение с комплексным числом." alt="" coords="5,5,142,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="190,5,323,32"/>
+<area shape="poly" title=" " alt="" coords="142,16,177,18,171,19,142,21"/>
+</map>
+</div>
+<div class="dynheader">
+Граф вызова функции:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a820afcbb330df716577459d7a3aa3a1c_icgraph.png" border="0" usemap="#aclass_complex_a820afcbb330df716577459d7a3aa3a1c_icgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a820afcbb330df716577459d7a3aa3a1c_icgraph" id="aclass_complex_a820afcbb330df716577459d7a3aa3a1c_icgraph">
+<area shape="rect" title="Сложение с комплексным числом." alt="" coords="190,5,326,32"/>
+<area shape="rect" href="class_complex.html#a54a8c50bf8704a61253c27efe111f07a" title="Сложение: вещественное число + комплексное." alt="" coords="5,5,142,32"/>
+<area shape="poly" title=" " alt="" coords="172,19,142,21,142,16,177,18"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a030fca0082197ce76131444f75766c69" name="a030fca0082197ce76131444f75766c69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a030fca0082197ce76131444f75766c69">&#9670;&#160;</a></span>operator+() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> Complex::operator+ </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Сложение с вещественным числом. </p>
+<p>Сложение комплексного числа с вещественным.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Вещественное слагаемое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Сумма</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Вещественное слагаемое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Сумма </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00112">112</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  113</span>{</div>
+<div class="line"><span class="lineno">  114</span>    <a class="code hl_function" href="#a7bf9edc279e3a3fda953bf2112f3d1bb">Complex</a> result;</div>
+<div class="line"><span class="lineno">  115</span>    result.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> + aRval;</div>
+<div class="line"><span class="lineno">  116</span>    result.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a>;</div>
+<div class="line"><span class="lineno">  117</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  118</span>}<span class="comment">// operator+</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a030fca0082197ce76131444f75766c69_cgraph.png" border="0" usemap="#aclass_complex_a030fca0082197ce76131444f75766c69_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a030fca0082197ce76131444f75766c69_cgraph" id="aclass_complex_a030fca0082197ce76131444f75766c69_cgraph">
+<area shape="rect" title="Сложение с вещественным числом." alt="" coords="5,5,142,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="190,5,323,32"/>
+<area shape="poly" title=" " alt="" coords="142,16,177,18,171,19,142,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aae6fdd5b1c287b517e2a19df7df0ad15" name="aae6fdd5b1c287b517e2a19df7df0ad15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae6fdd5b1c287b517e2a19df7df0ad15">&#9670;&#160;</a></span>operator+=() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> &amp; Complex::operator+= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Прибавление комплексного числа к текущему. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Прибавляемое число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Прибавляемое число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00176">176</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  177</span>{</div>
+<div class="line"><span class="lineno">  178</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> += aRval.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a>;</div>
+<div class="line"><span class="lineno">  179</span>    <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> += aRval.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a>;</div>
+<div class="line"><span class="lineno">  180</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">  181</span>}<span class="comment">// operator+=</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_aae6fdd5b1c287b517e2a19df7df0ad15_cgraph.png" border="0" usemap="#aclass_complex_aae6fdd5b1c287b517e2a19df7df0ad15_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_aae6fdd5b1c287b517e2a19df7df0ad15_cgraph" id="aclass_complex_aae6fdd5b1c287b517e2a19df7df0ad15_cgraph">
+<area shape="rect" title="Прибавление комплексного числа к текущему." alt="" coords="5,5,150,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="198,5,331,32"/>
+<area shape="poly" title=" " alt="" coords="150,16,185,19,180,19,150,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a7ab96e130b03669ac03ae91d80d88271" name="a7ab96e130b03669ac03ae91d80d88271"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ab96e130b03669ac03ae91d80d88271">&#9670;&#160;</a></span>operator+=() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> &amp; Complex::operator+= </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Прибавление вещественного числа к текущему. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Прибавляемое число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Прибавляемое число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00215">215</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  216</span>{</div>
+<div class="line"><span class="lineno">  217</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> += aRval;</div>
+<div class="line"><span class="lineno">  218</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">  219</span>}<span class="comment">// operator+=</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a7ab96e130b03669ac03ae91d80d88271_cgraph.png" border="0" usemap="#aclass_complex_a7ab96e130b03669ac03ae91d80d88271_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a7ab96e130b03669ac03ae91d80d88271_cgraph" id="aclass_complex_a7ab96e130b03669ac03ae91d80d88271_cgraph">
+<area shape="rect" title="Прибавление вещественного числа к текущему." alt="" coords="5,5,150,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="198,5,331,32"/>
+<area shape="poly" title=" " alt="" coords="150,16,185,19,180,19,150,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a36739619a07b5478bcd8a28ad2f8b7da" name="a36739619a07b5478bcd8a28ad2f8b7da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36739619a07b5478bcd8a28ad2f8b7da">&#9670;&#160;</a></span>operator-() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> Complex::operator- </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вычитание комплексного числа. </p>
+<p>Вычитание комплексных чисел.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Вычитаемое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Разность текущего числа и other</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Вычитаемое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Разность текущего числа и aRval </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00099">99</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  100</span>{</div>
+<div class="line"><span class="lineno">  101</span>    <a class="code hl_function" href="#a7bf9edc279e3a3fda953bf2112f3d1bb">Complex</a> result;</div>
+<div class="line"><span class="lineno">  102</span>    result.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> - aRval.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a>;</div>
+<div class="line"><span class="lineno">  103</span>    result.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> - aRval.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a>;</div>
+<div class="line"><span class="lineno">  104</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  105</span>}<span class="comment">// operator-</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a36739619a07b5478bcd8a28ad2f8b7da_cgraph.png" border="0" usemap="#aclass_complex_a36739619a07b5478bcd8a28ad2f8b7da_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a36739619a07b5478bcd8a28ad2f8b7da_cgraph" id="aclass_complex_a36739619a07b5478bcd8a28ad2f8b7da_cgraph">
+<area shape="rect" title="Вычитание комплексного числа." alt="" coords="5,5,138,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="186,5,319,32"/>
+<area shape="poly" title=" " alt="" coords="138,16,172,18,167,19,138,21"/>
+</map>
+</div>
+<div class="dynheader">
+Граф вызова функции:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a36739619a07b5478bcd8a28ad2f8b7da_icgraph.png" border="0" usemap="#aclass_complex_a36739619a07b5478bcd8a28ad2f8b7da_icgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a36739619a07b5478bcd8a28ad2f8b7da_icgraph" id="aclass_complex_a36739619a07b5478bcd8a28ad2f8b7da_icgraph">
+<area shape="rect" title="Вычитание комплексного числа." alt="" coords="186,5,318,32"/>
+<area shape="rect" href="class_complex.html#ae431aec94b72b7ed60b0f2560280e4a7" title="Вычитание: вещественное число − комплексное." alt="" coords="5,5,138,32"/>
+<area shape="poly" title=" " alt="" coords="168,19,138,21,138,16,173,18"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ab841d2a1a88acb65ba813f664ecafbc8" name="ab841d2a1a88acb65ba813f664ecafbc8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab841d2a1a88acb65ba813f664ecafbc8">&#9670;&#160;</a></span>operator-() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> Complex::operator- </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вычитание вещественного числа. </p>
+<p>Вычитание вещественного числа из комплексного.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Вещественное вычитаемое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Разность</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Вещественное вычитаемое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Разность </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00125">125</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  126</span>{</div>
+<div class="line"><span class="lineno">  127</span>    <a class="code hl_function" href="#a7bf9edc279e3a3fda953bf2112f3d1bb">Complex</a> result( *<span class="keyword">this</span> );</div>
+<div class="line"><span class="lineno">  128</span>    result.Re = <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> - aRval;</div>
+<div class="line"><span class="lineno">  129</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  130</span>}<span class="comment">// operator-</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_ab841d2a1a88acb65ba813f664ecafbc8_cgraph.png" border="0" usemap="#aclass_complex_ab841d2a1a88acb65ba813f664ecafbc8_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_ab841d2a1a88acb65ba813f664ecafbc8_cgraph" id="aclass_complex_ab841d2a1a88acb65ba813f664ecafbc8_cgraph">
+<area shape="rect" title="Вычитание вещественного числа." alt="" coords="5,5,138,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="186,5,319,32"/>
+<area shape="poly" title=" " alt="" coords="138,16,172,18,167,19,138,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ad564b39e1ee7a3f5135dd20a7bbd6eaa" name="ad564b39e1ee7a3f5135dd20a7bbd6eaa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad564b39e1ee7a3f5135dd20a7bbd6eaa">&#9670;&#160;</a></span>operator-=() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> &amp; Complex::operator-= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вычитание комплексного числа из текущего. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Вычитаемое число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Вычитаемое число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00188">188</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  189</span>{</div>
+<div class="line"><span class="lineno">  190</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> -= aRval.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a>;</div>
+<div class="line"><span class="lineno">  191</span>    <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> -= aRval.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a>;</div>
+<div class="line"><span class="lineno">  192</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">  193</span>}<span class="comment">// operator-=</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_ad564b39e1ee7a3f5135dd20a7bbd6eaa_cgraph.png" border="0" usemap="#aclass_complex_ad564b39e1ee7a3f5135dd20a7bbd6eaa_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_ad564b39e1ee7a3f5135dd20a7bbd6eaa_cgraph" id="aclass_complex_ad564b39e1ee7a3f5135dd20a7bbd6eaa_cgraph">
+<area shape="rect" title="Вычитание комплексного числа из текущего." alt="" coords="5,5,146,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="194,5,327,32"/>
+<area shape="poly" title=" " alt="" coords="146,16,181,19,176,19,146,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a2d3bbbb5f95269c030a3a658dc3ba0d4" name="a2d3bbbb5f95269c030a3a658dc3ba0d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d3bbbb5f95269c030a3a658dc3ba0d4">&#9670;&#160;</a></span>operator-=() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> &amp; Complex::operator-= </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вычитание вещественного числа из текущего. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Вычитаемое число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Вычитаемое число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00226">226</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  227</span>{</div>
+<div class="line"><span class="lineno">  228</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> -= aRval;</div>
+<div class="line"><span class="lineno">  229</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">  230</span>}<span class="comment">// operator-=</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a2d3bbbb5f95269c030a3a658dc3ba0d4_cgraph.png" border="0" usemap="#aclass_complex_a2d3bbbb5f95269c030a3a658dc3ba0d4_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a2d3bbbb5f95269c030a3a658dc3ba0d4_cgraph" id="aclass_complex_a2d3bbbb5f95269c030a3a658dc3ba0d4_cgraph">
+<area shape="rect" title="Вычитание вещественного числа из текущего." alt="" coords="5,5,146,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="194,5,327,32"/>
+<area shape="poly" title=" " alt="" coords="146,16,181,19,176,19,146,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a9db5c4617a5d1cb9c552d7a97492b6a9" name="a9db5c4617a5d1cb9c552d7a97492b6a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9db5c4617a5d1cb9c552d7a97492b6a9">&#9670;&#160;</a></span>operator/()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> Complex::operator/ </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Деление на комплексное число. </p>
+<p>Деление комплексного числа на вещественное.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Делитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Частное</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Вещественный делитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Частное </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00163">163</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  164</span>{</div>
+<div class="line"><span class="lineno">  165</span>    <a class="code hl_function" href="#a7bf9edc279e3a3fda953bf2112f3d1bb">Complex</a> result;</div>
+<div class="line"><span class="lineno">  166</span>    result.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> / aRval;</div>
+<div class="line"><span class="lineno">  167</span>    result.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> / aRval;</div>
+<div class="line"><span class="lineno">  168</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  169</span>}<span class="comment">// operator/</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a9db5c4617a5d1cb9c552d7a97492b6a9_cgraph.png" border="0" usemap="#aclass_complex_a9db5c4617a5d1cb9c552d7a97492b6a9_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a9db5c4617a5d1cb9c552d7a97492b6a9_cgraph" id="aclass_complex_a9db5c4617a5d1cb9c552d7a97492b6a9_cgraph">
+<area shape="rect" title="Деление на комплексное число." alt="" coords="5,5,138,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="186,5,319,32"/>
+<area shape="poly" title=" " alt="" coords="138,16,172,18,167,19,138,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a0a307b8de55cd8f98625c65af7976b81" name="a0a307b8de55cd8f98625c65af7976b81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a307b8de55cd8f98625c65af7976b81">&#9670;&#160;</a></span>operator/=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> &amp; Complex::operator/= </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Деление текущего числа на вещественное. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Делитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Делитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00249">249</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  250</span>{</div>
+<div class="line"><span class="lineno">  251</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> /= aRval;</div>
+<div class="line"><span class="lineno">  252</span>    <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> /= aRval;</div>
+<div class="line"><span class="lineno">  253</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">  254</span>}<span class="comment">// operator/=</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a0a307b8de55cd8f98625c65af7976b81_cgraph.png" border="0" usemap="#aclass_complex_a0a307b8de55cd8f98625c65af7976b81_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a0a307b8de55cd8f98625c65af7976b81_cgraph" id="aclass_complex_a0a307b8de55cd8f98625c65af7976b81_cgraph">
+<area shape="rect" title="Деление текущего числа на вещественное." alt="" coords="5,5,146,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="194,5,327,32"/>
+<area shape="poly" title=" " alt="" coords="146,16,181,19,176,19,146,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a3c57cf8e8be7a9314a20cb3d770f71cf" name="a3c57cf8e8be7a9314a20cb3d770f71cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c57cf8e8be7a9314a20cb3d770f71cf">&#9670;&#160;</a></span>operator=() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> &amp; Complex::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Присваивание комплексного числа. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Присваиваемое число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Присваиваемое число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00261">261</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  262</span>{</div>
+<div class="line"><span class="lineno">  263</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = aRval.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a>;</div>
+<div class="line"><span class="lineno">  264</span>    <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = aRval.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a>;</div>
+<div class="line"><span class="lineno">  265</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">  266</span>}<span class="comment">// operator=</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a3c57cf8e8be7a9314a20cb3d770f71cf_cgraph.png" border="0" usemap="#aclass_complex_a3c57cf8e8be7a9314a20cb3d770f71cf_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a3c57cf8e8be7a9314a20cb3d770f71cf_cgraph" id="aclass_complex_a3c57cf8e8be7a9314a20cb3d770f71cf_cgraph">
+<area shape="rect" title="Присваивание комплексного числа." alt="" coords="5,5,142,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="190,5,323,32"/>
+<area shape="poly" title=" " alt="" coords="142,16,177,18,171,19,142,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="a9e4a61b6e0f9b1cd652be7f480f32899" name="a9e4a61b6e0f9b1cd652be7f480f32899"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e4a61b6e0f9b1cd652be7f480f32899">&#9670;&#160;</a></span>operator=() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> &amp; Complex::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>aRval</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Присваивание вещественного числа. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">other</td><td>Присваиваемое вещественное число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRval</td><td>Присваиваемое вещественное число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на текущий объект</dd></dl>
+<p>Мнимая часть обнуляется. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00274">274</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  275</span>{</div>
+<div class="line"><span class="lineno">  276</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = aRval;</div>
+<div class="line"><span class="lineno">  277</span>    <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = 0.0;</div>
+<div class="line"><span class="lineno">  278</span>    <span class="keywordflow">return</span> *<span class="keyword">this</span>;</div>
+<div class="line"><span class="lineno">  279</span>}<span class="comment">// operator=</span></div>
+</div><!-- fragment --><div class="dynheader">
+Граф вызовов:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_complex_a9e4a61b6e0f9b1cd652be7f480f32899_cgraph.png" border="0" usemap="#aclass_complex_a9e4a61b6e0f9b1cd652be7f480f32899_cgraph" loading="lazy" alt=""/></div>
+<map name="aclass_complex_a9e4a61b6e0f9b1cd652be7f480f32899_cgraph" id="aclass_complex_a9e4a61b6e0f9b1cd652be7f480f32899_cgraph">
+<area shape="rect" title="Присваивание вещественного числа." alt="" coords="5,5,142,32"/>
+<area shape="rect" href="class_complex.html#a7bf9edc279e3a3fda953bf2112f3d1bb" title="Конструктор с параметрами (по умолчанию 0 + 0i)." alt="" coords="190,5,323,32"/>
+<area shape="poly" title=" " alt="" coords="142,16,177,18,171,19,142,21"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="ae89f691ae1104d55c8beb8075931890a" name="ae89f691ae1104d55c8beb8075931890a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae89f691ae1104d55c8beb8075931890a">&#9670;&#160;</a></span>Set()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Complex::Set </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>aRe</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>aIm</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Установить новые значения действительной и мнимой частей. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aRe</td><td>Новое значение действительной части </td></tr>
+    <tr><td class="paramname">aIm</td><td>Новое значение мнимой части (по умолчанию 0)</td></tr>
+    <tr><td class="paramname">aRe</td><td>Новое значение действительной части </td></tr>
+    <tr><td class="paramname">aIm</td><td>Новое значение мнимой части </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00057">57</a></p>
+<div class="fragment"><div class="line"><span class="lineno">   58</span>{</div>
+<div class="line"><span class="lineno">   59</span>    <a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = aRe;</div>
+<div class="line"><span class="lineno">   60</span>    <a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = aIm;</div>
+<div class="line"><span class="lineno">   61</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Друзья класса и относящимся к классу обозначения</h2>
+<a id="aa2a98323fa25196f6638e8610dda5938" name="aa2a98323fa25196f6638e8610dda5938"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2a98323fa25196f6638e8610dda5938">&#9670;&#160;</a></span>operator*</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> operator* </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>left</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>right</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Умножение: вещественное число * комплексное. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">left</td><td>Вещественный множитель </td></tr>
+    <tr><td class="paramname">right</td><td>Комплексный множитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Произведение</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aLval</td><td>Вещественный множитель </td></tr>
+    <tr><td class="paramname">a</td><td>Комплексный множитель </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Произведение </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00345">345</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  346</span>{</div>
+<div class="line"><span class="lineno">  347</span>    <a class="code hl_function" href="#a7bf9edc279e3a3fda953bf2112f3d1bb">Complex</a> r;</div>
+<div class="line"><span class="lineno">  348</span>    r.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = aLval * a.Re;</div>
+<div class="line"><span class="lineno">  349</span>    r.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = aLval * a.Im;</div>
+<div class="line"><span class="lineno">  350</span>    <span class="keywordflow">return</span> r;</div>
+<div class="line"><span class="lineno">  351</span>}<span class="comment">// operator*</span></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a54a8c50bf8704a61253c27efe111f07a" name="a54a8c50bf8704a61253c27efe111f07a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54a8c50bf8704a61253c27efe111f07a">&#9670;&#160;</a></span>operator+</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> operator+ </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>left</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>right</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Сложение: вещественное число + комплексное. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">left</td><td>Вещественное слагаемое </td></tr>
+    <tr><td class="paramname">right</td><td>Комплексное слагаемое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Сумма</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aLval</td><td>Вещественное слагаемое </td></tr>
+    <tr><td class="paramname">aRval</td><td>Комплексное слагаемое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Сумма </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00317">317</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  318</span>{</div>
+<div class="line"><span class="lineno">  319</span>    <a class="code hl_function" href="#a7bf9edc279e3a3fda953bf2112f3d1bb">Complex</a> result;</div>
+<div class="line"><span class="lineno">  320</span>    result.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = aLval + aRval.Re;</div>
+<div class="line"><span class="lineno">  321</span>    result.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = aRval.Im;</div>
+<div class="line"><span class="lineno">  322</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  323</span>}<span class="comment">// operator+</span></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="ae431aec94b72b7ed60b0f2560280e4a7" name="ae431aec94b72b7ed60b0f2560280e4a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae431aec94b72b7ed60b0f2560280e4a7">&#9670;&#160;</a></span>operator-</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_complex.html">Complex</a> operator- </td>
+          <td>(</td>
+          <td class="paramtype">const double &amp;</td>          <td class="paramname"><span class="paramname"><em>left</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>right</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Вычитание: вещественное число − комплексное. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">left</td><td>Вещественное уменьшаемое </td></tr>
+    <tr><td class="paramname">right</td><td>Комплексное вычитаемое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Разность</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">aLval</td><td>Вещественное уменьшаемое </td></tr>
+    <tr><td class="paramname">aRval</td><td>Комплексное вычитаемое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Разность </dd></dl>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00331">331</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  332</span>{</div>
+<div class="line"><span class="lineno">  333</span>    <a class="code hl_function" href="#a7bf9edc279e3a3fda953bf2112f3d1bb">Complex</a> result;</div>
+<div class="line"><span class="lineno">  334</span>    result.<a class="code hl_variable" href="#aed0f7f2a72da406620581d863a6dc333">Re</a> = aLval - aRval.Re;</div>
+<div class="line"><span class="lineno">  335</span>    result.<a class="code hl_variable" href="#a25938efdb07e8d21e4a07392a3494e0b">Im</a> = -aRval.Im;</div>
+<div class="line"><span class="lineno">  336</span>    <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  337</span>}<span class="comment">// operator-</span></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a05c7798a2023e2c234dd74b73691f605" name="a05c7798a2023e2c234dd74b73691f605"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05c7798a2023e2c234dd74b73691f605">&#9670;&#160;</a></span>operator&lt;&lt;</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ostream &amp; operator&lt;&lt; </td>
+          <td>(</td>
+          <td class="paramtype">ostream &amp;</td>          <td class="paramname"><span class="paramname"><em>out</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>c</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Оператор вывода комплексного числа в поток. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">out</td><td>Выходной поток </td></tr>
+    <tr><td class="paramname">c</td><td>Выводимое комплексное число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на выходной поток</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">stream</td><td>Выходной поток </td></tr>
+    <tr><td class="paramname">a</td><td>Выводимое комплексное число </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на выходной поток</dd></dl>
+<p>Вывод в формате Re+Imi. </p>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00302">302</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  303</span>{</div>
+<div class="line"><span class="lineno">  304</span>    stream &lt;&lt; a.Re;</div>
+<div class="line"><span class="lineno">  305</span>    <span class="keywordflow">if</span>( !( a.Im &lt; 0) )</div>
+<div class="line"><span class="lineno">  306</span>        stream &lt;&lt; <span class="charliteral">&#39;+&#39;</span>;</div>
+<div class="line"><span class="lineno">  307</span>    stream &lt;&lt; a.Im &lt;&lt; <span class="charliteral">&#39;i&#39;</span>;</div>
+<div class="line"><span class="lineno">  308</span>    <span class="keywordflow">return</span> stream;</div>
+<div class="line"><span class="lineno">  309</span>}<span class="comment">// operator&lt;&lt;</span></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="acc3282f5d4985397f0d3da71f28334cf" name="acc3282f5d4985397f0d3da71f28334cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc3282f5d4985397f0d3da71f28334cf">&#9670;&#160;</a></span>operator&gt;&gt;</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">istream &amp; operator&gt;&gt; </td>
+          <td>(</td>
+          <td class="paramtype">istream &amp;</td>          <td class="paramname"><span class="paramname"><em>in</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_complex.html">Complex</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>c</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Оператор ввода комплексного числа из потока. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">in</td><td>Входной поток </td></tr>
+    <tr><td class="paramname">c</td><td>Комплексное число, в которое производится ввод </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на входной поток</dd></dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">stream</td><td>Входной поток </td></tr>
+    <tr><td class="paramname">a</td><td>Комплексное число, в которое производится ввод </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на входной поток</dd></dl>
+<p>Формат: Re Im tmp (tmp — разделитель, например 'i'). </p>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a> строка <a class="el" href="mycomplex_8cpp_source.html#l00288">288</a></p>
+<div class="fragment"><div class="line"><span class="lineno">  289</span>{</div>
+<div class="line"><span class="lineno">  290</span>    <span class="keywordtype">char</span> tmp[256];</div>
+<div class="line"><span class="lineno">  291</span>    stream &gt;&gt; a.Re &gt;&gt; a.Im &gt;&gt; tmp;</div>
+<div class="line"><span class="lineno">  292</span>    <span class="keywordflow">return</span> stream;</div>
+<div class="line"><span class="lineno">  293</span>}<span class="comment">// operator&gt;&gt;</span></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a25938efdb07e8d21e4a07392a3494e0b" name="a25938efdb07e8d21e4a07392a3494e0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25938efdb07e8d21e4a07392a3494e0b">&#9670;&#160;</a></span>Im</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Complex::Im</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Мнимая часть числа </p>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8h_source.html">mycomplex.h</a> строка <a class="el" href="mycomplex_8h_source.html#l00031">31</a></p>
+
+</div>
+</div>
+<a id="aed0f7f2a72da406620581d863a6dc333" name="aed0f7f2a72da406620581d863a6dc333"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed0f7f2a72da406620581d863a6dc333">&#9670;&#160;</a></span>Re</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Complex::Re</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Действительная часть числа </p>
+
+<p class="definition">См. определение в файле <a class="el" href="mycomplex_8h_source.html">mycomplex.h</a> строка <a class="el" href="mycomplex_8h_source.html#l00030">30</a></p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="mycomplex_8h_source.html">mycomplex.h</a></li>
+<li><a class="el" href="mycomplex_8cpp_source.html">mycomplex.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_complex.html">Complex</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

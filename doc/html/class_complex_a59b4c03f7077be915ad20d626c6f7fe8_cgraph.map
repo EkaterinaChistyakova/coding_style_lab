@@ -1,0 +1,5 @@
+<map id="Complex::operator double" name="Complex::operator double">
+<area shape="rect" id="Node000001" title="Преобразование комплексного числа к типу double." alt="" coords="5,5,176,32"/>
+<area shape="rect" id="Node000002" href="$class_complex.html#a58d7c29c61d424236f183767ed57b716" title="Вычислить модуль комплексного числа." alt="" coords="224,5,326,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="176,16,211,19,205,19,176,21"/>
+</map>

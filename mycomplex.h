@@ -1,9 +1,17 @@
 //---------------------------------------------------
-// ����: mycomplex.h
-// ��������� ������ Complex (����������� �����).
-// �������� ���������� �������������, �������,
-// �������������� ���������� � ���������� �����/������.
+// Файл: mycomplex.h
+// Заголовок класса Complex (комплексное число).
+// Содержит объявления конструкторов, методов,
+// арифметических операторов и операторов ввода/вывода.
 //---------------------------------------------------
+
+/**
+ * @file mycomplex.h
+ * @brief Заголовочный файл класса Complex — работа с комплексными числами.
+ * @details Содержит объявление класса Complex, его конструкторов,
+ *          методов, арифметических операторов и операторов ввода/вывода.
+ */
+
 #ifndef _MY_COMPLEX_H_
 #define _MY_COMPLEX_H_
 
@@ -11,58 +19,238 @@
 
 using namespace std;
 
-//---------------------------------------------------
-// ����� Complex � ����������� ����� ���� Re + Im*i.
-//---------------------------------------------------
+/**
+ * @brief Класс комплексного числа вида Re + Im*i.
+ * @details Хранит действительную (Re) и мнимую (Im) части числа
+ *          и поддерживает арифметические операции, сравнение,
+ *          ввод/вывод через потоки.
+ */
 class Complex
 {
-    double Re; // �������������� �����
-	double Im; // ������ �����
+    double Re; ///< Действительная часть числа
+    double Im; ///< Мнимая часть числа
 
 public:
-    // ������������ � ����������
+    //---------------------------------------------------
+    // Конструкторы и деструктор
+    //---------------------------------------------------
+
+    /**
+     * @brief Конструктор с параметрами (по умолчанию 0 + 0i).
+     * @param aRe Действительная часть
+     * @param aIm Мнимая часть
+     */
     Complex( double aRe = 0, double aIm = 0 );
-    Complex( const Complex& );
+
+    /**
+     * @brief Конструктор копирования.
+     * @param other Копируемое комплексное число
+     */
+    Complex( const Complex& other );
+
+    /**
+     * @brief Деструктор.
+     */
     ~Complex();
 
-    // ��������� �������� � ��������������
+    //---------------------------------------------------
+    // Установка значений и преобразование
+    //---------------------------------------------------
+
+    /**
+     * @brief Установить новые значения действительной и мнимой частей.
+     * @param aRe Новое значение действительной части
+     * @param aIm Новое значение мнимой части (по умолчанию 0)
+     */
     void Set( double aRe, double aIm = 0 );
+
+    /**
+     * @brief Преобразование комплексного числа к типу double.
+     * @return Действительная часть числа
+     */
     operator double();
+
+    /**
+     * @brief Вычислить модуль комплексного числа.
+     * @return Модуль числа: sqrt(Re^2 + Im^2)
+     */
     double abs();
 
-    // ��������� ����/�����
-    friend istream& operator>>( istream&, Complex& );
-    friend ostream& operator<<( ostream&, Complex& );
+    //---------------------------------------------------
+    // Потоковый ввод/вывод
+    //---------------------------------------------------
 
-    // �������������� ��������� � ����������� ������
-    Complex operator+( const Complex& );
-    Complex operator-( const Complex& );
-    Complex operator*( const Complex& );
-    Complex operator/( const double& );
+    /**
+     * @brief Оператор ввода комплексного числа из потока.
+     * @param in Входной поток
+     * @param c Комплексное число, в которое производится ввод
+     * @return Ссылка на входной поток
+     */
+    friend istream& operator>>( istream& in, Complex& c );
 
-    // �������������� ��������� � double
-    Complex operator+( const double& );
-    Complex operator-( const double& );
-    Complex operator*( const double& );
+    /**
+     * @brief Оператор вывода комплексного числа в поток.
+     * @param out Выходной поток
+     * @param c Выводимое комплексное число
+     * @return Ссылка на выходной поток
+     */
+    friend ostream& operator<<( ostream& out, Complex& c );
 
-    // ������������� ��������� � double �����
-    friend Complex operator+( const double&, const Complex& );
-    friend Complex operator-( const double&, const Complex& );
-    friend Complex operator*( const double&, const Complex& );
+    //---------------------------------------------------
+    // Арифметические операторы с комплексным числом
+    //---------------------------------------------------
 
-    // ��������� ��������� ������������
-    Complex& operator+=( const Complex& );
-    Complex& operator-=( const Complex& );
-    Complex& operator*=( const Complex& );
+    /**
+     * @brief Сложение с комплексным числом.
+     * @param other Второе слагаемое
+     * @return Сумма текущего числа и other
+     */
+    Complex operator+( const Complex& other );
 
-    Complex& operator+=( const double& );
-    Complex& operator-=( const double& );
-    Complex& operator*=( const double& );
-    Complex& operator/=( const double& );
+    /**
+     * @brief Вычитание комплексного числа.
+     * @param other Вычитаемое
+     * @return Разность текущего числа и other
+     */
+    Complex operator-( const Complex& other );
 
-    // ��������� ������������
-    Complex& operator=( const Complex& );
-    Complex& operator=( const double& );
+    /**
+     * @brief Умножение на комплексное число.
+     * @param other Второй множитель
+     * @return Произведение
+     */
+    Complex operator*( const Complex& other );
+
+    /**
+     * @brief Деление на комплексное число.
+     * @param other Делитель
+     * @return Частное
+     */
+    Complex operator/( const double& other );
+
+    //---------------------------------------------------
+    // Арифметические операторы с double
+    //---------------------------------------------------
+
+    /**
+     * @brief Сложение с вещественным числом.
+     * @param other Вещественное слагаемое
+     * @return Сумма
+     */
+    Complex operator+( const double& other );
+
+    /**
+     * @brief Вычитание вещественного числа.
+     * @param other Вещественное вычитаемое
+     * @return Разность
+     */
+    Complex operator-( const double& other );
+
+    /**
+     * @brief Умножение на вещественное число.
+     * @param other Вещественный множитель
+     * @return Произведение
+     */
+    Complex operator*( const double& other );
+
+    //---------------------------------------------------
+    // Дружественные операторы с double слева
+    //---------------------------------------------------
+
+    /**
+     * @brief Сложение: вещественное число + комплексное.
+     * @param left Вещественное слагаемое
+     * @param right Комплексное слагаемое
+     * @return Сумма
+     */
+    friend Complex operator+( const double& left, const Complex& right );
+
+    /**
+     * @brief Вычитание: вещественное число − комплексное.
+     * @param left Вещественное уменьшаемое
+     * @param right Комплексное вычитаемое
+     * @return Разность
+     */
+    friend Complex operator-( const double& left, const Complex& right );
+
+    /**
+     * @brief Умножение: вещественное число * комплексное.
+     * @param left Вещественный множитель
+     * @param right Комплексный множитель
+     * @return Произведение
+     */
+    friend Complex operator*( const double& left, const Complex& right );
+
+    //---------------------------------------------------
+    // Составные операторы присваивания
+    //---------------------------------------------------
+
+    /**
+     * @brief Прибавление комплексного числа к текущему.
+     * @param other Прибавляемое число
+     * @return Ссылка на текущий объект
+     */
+    Complex& operator+=( const Complex& other );
+
+    /**
+     * @brief Вычитание комплексного числа из текущего.
+     * @param other Вычитаемое число
+     * @return Ссылка на текущий объект
+     */
+    Complex& operator-=( const Complex& other );
+
+    /**
+     * @brief Умножение текущего числа на комплексное.
+     * @param other Множитель
+     * @return Ссылка на текущий объект
+     */
+    Complex& operator*=( const Complex& other );
+
+    /**
+     * @brief Прибавление вещественного числа к текущему.
+     * @param other Прибавляемое число
+     * @return Ссылка на текущий объект
+     */
+    Complex& operator+=( const double& other );
+
+    /**
+     * @brief Вычитание вещественного числа из текущего.
+     * @param other Вычитаемое число
+     * @return Ссылка на текущий объект
+     */
+    Complex& operator-=( const double& other );
+
+    /**
+     * @brief Умножение текущего числа на вещественное.
+     * @param other Множитель
+     * @return Ссылка на текущий объект
+     */
+    Complex& operator*=( const double& other );
+
+    /**
+     * @brief Деление текущего числа на вещественное.
+     * @param other Делитель
+     * @return Ссылка на текущий объект
+     */
+    Complex& operator/=( const double& other );
+
+    //---------------------------------------------------
+    // Операторы присваивания
+    //---------------------------------------------------
+
+    /**
+     * @brief Присваивание комплексного числа.
+     * @param other Присваиваемое число
+     * @return Ссылка на текущий объект
+     */
+    Complex& operator=( const Complex& other );
+
+    /**
+     * @brief Присваивание вещественного числа.
+     * @param other Присваиваемое вещественное число
+     * @return Ссылка на текущий объект
+     */
+    Complex& operator=( const double& other );
 };
 
 #endif
